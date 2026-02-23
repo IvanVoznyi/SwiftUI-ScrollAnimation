@@ -1,6 +1,6 @@
 //
-//  Scroll__AnimationApp.swift
-//  Scroll _Animation
+//  Scroll_AnimationApp.swift
+//  Scroll_Animation
 //
 //  Created by Ivan Voznyi on 2/19/26.
 //

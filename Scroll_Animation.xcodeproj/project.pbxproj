@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		5602FF2F2F47442800E7A4EA /* Scroll _Animation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Scroll _Animation.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5602FF2F2F47442800E7A4EA /* Scroll_Animation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scroll_Animation.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		5602FF312F47442800E7A4EA /* Scroll _Animation */ = {
+		5602FF312F47442800E7A4EA /* Scroll_Animation */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Scroll _Animation";
+			path = Scroll_Animation;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		5602FF262F47442800E7A4EA = {
 			isa = PBXGroup;
 			children = (
-				5602FF312F47442800E7A4EA /* Scroll _Animation */,
+				5602FF312F47442800E7A4EA /* Scroll_Animation */,
 				5602FF302F47442800E7A4EA /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		5602FF302F47442800E7A4EA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5602FF2F2F47442800E7A4EA /* Scroll _Animation.app */,
+				5602FF2F2F47442800E7A4EA /* Scroll_Animation.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5602FF2E2F47442800E7A4EA /* Scroll _Animation */ = {
+		5602FF2E2F47442800E7A4EA /* Scroll_Animation */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5602FF3A2F47442900E7A4EA /* Build configuration list for PBXNativeTarget "Scroll _Animation" */;
+			buildConfigurationList = 5602FF3A2F47442900E7A4EA /* Build configuration list for PBXNativeTarget "Scroll_Animation" */;
 			buildPhases = (
 				5602FF2B2F47442800E7A4EA /* Sources */,
 				5602FF2C2F47442800E7A4EA /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				5602FF312F47442800E7A4EA /* Scroll _Animation */,
+				5602FF312F47442800E7A4EA /* Scroll_Animation */,
 			);
-			name = "Scroll _Animation";
+			name = Scroll_Animation;
 			packageProductDependencies = (
 			);
 			productName = "Scroll _Animation";
-			productReference = 5602FF2F2F47442800E7A4EA /* Scroll _Animation.app */;
+			productReference = 5602FF2F2F47442800E7A4EA /* Scroll_Animation.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5602FF2A2F47442800E7A4EA /* Build configuration list for PBXProject "Scroll _Animation" */;
+			buildConfigurationList = 5602FF2A2F47442800E7A4EA /* Build configuration list for PBXProject "Scroll_Animation" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5602FF2E2F47442800E7A4EA /* Scroll _Animation */,
+				5602FF2E2F47442800E7A4EA /* Scroll_Animation */,
 			);
 		};
 /* End PBXProject section */
@@ -185,6 +185,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -240,6 +241,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -251,6 +253,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GYDC2D2B46;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -282,6 +285,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GYDC2D2B46;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -309,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5602FF2A2F47442800E7A4EA /* Build configuration list for PBXProject "Scroll _Animation" */ = {
+		5602FF2A2F47442800E7A4EA /* Build configuration list for PBXProject "Scroll_Animation" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5602FF382F47442900E7A4EA /* Debug */,
@@ -318,7 +322,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5602FF3A2F47442900E7A4EA /* Build configuration list for PBXNativeTarget "Scroll _Animation" */ = {
+		5602FF3A2F47442900E7A4EA /* Build configuration list for PBXNativeTarget "Scroll_Animation" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5602FF3B2F47442900E7A4EA /* Debug */,
